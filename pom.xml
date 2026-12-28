@@ -35,11 +35,11 @@ SPDX-License-Identifier: Apache-2.0
   <properties>
 
     <!-- versions -->
-    <plugin.enforcer.version>3.6.3</plugin.enforcer.version>
-    <plugin.versions.version>2.23.0</plugin.versions.version>
+    <plugin.enforcer.version>3.8.0</plugin.enforcer.version>
+    <plugin.versions.version>2.26.0</plugin.versions.version>
     <plugin.compiler.version>3.16.0</plugin.compiler.version>
     <plugin.release.version>3.3.1</plugin.release.version>
-    <plugin.source.version>3.4.0</plugin.source.version>
+    <plugin.source.version>3.5.0</plugin.source.version>
     <plugin.assembly.version>3.8.0</plugin.assembly.version>
     <plugin.jar.version>3.5.1</plugin.jar.version>
     <plugin.javadoc.version>2.9.1</plugin.javadoc.version>
